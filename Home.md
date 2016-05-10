@@ -1,1 +1,1 @@
-Welcome to the volley-wrapper wiki!
+This project is a wrapper of the Volley network library for Android. The reason why I created it is because after using Volley for a couple of projects I realized I ended up implementing the same code over and over to be able to easily send requests and parse responses using Gson, so I decided to abstract all that code to a library that I can use on every project, and hopefully other people can use it too to make the interaction with Volley a bit easier.
